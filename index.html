@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <form action="">
+            <div class="main">
+            <h1>Student Detail</h1>
+
+            <label>Full name:</label>
+            <input type="text" id="s1" required>
+
+            <label>Contact Number:</label>
+            <input type="number" id="s2" required>
+
+            <label>E-Mail:</label>
+            <input type="email" id="s3" required>
+
+            <label>Section:</label>
+            <input type="text" id="s4" required>
+
+            <button type="button" onclick="sam()">Submit</button>
+            <button type="button" onclick="clean()">Clear</button>
+    </div>
+    </form>
+    <div class="me">
+        <div id="ansh1">Full name:</div>
+        <div id="ansh2">Contact Number:</div>
+        <div id="ansh3">E-Mail:</div>
+        <div id="ansh4">Section:</div>
+    </div>
+
+    <script>
+        let s1 = document.getElementById('s1')
+        let s2 = document.getElementById('s2')
+        let s3 = document.getElementById('s3')
+        let s4 = document.getElementById('s4')
+
+        let ansh1 = document.getElementById('ansh1')
+        let ansh2 = document.getElementById('ansh2')
+        let ansh3 = document.getElementById('ansh3')
+        let ansh4 = document.getElementById('ansh4')
+
+        function sam() {
+            ansh1.innerText = s1.value
+            ansh2.innerText = s2.value
+            ansh3.innerText = s3.value
+            ansh4.innerText = s4.value
+        }
+
+        function clean(){
+            ansh1.innerText = " "
+             ansh2.innerText = " "
+              ansh3.innerText = " "
+               ansh4.innerText = " "
+
+                 s1.value = " "
+             s2.value = " "
+              s3.value = " "
+              s4.value = " "
+        }
+    </script>
+</body>
+
+</html>
