@@ -8,9 +8,9 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
+<body id="s11">
     <form action="">
-            <div class="main">
+        <div class="main">
             <h1>Student Detail</h1>
 
             <label>Full name:</label>
@@ -27,7 +27,9 @@
 
             <button type="button" onclick="sam()">Submit</button>
             <button type="button" onclick="clean()">Clear</button>
-    </div>
+            <button onclick="pick()">black</button>
+            <button onclick="pick1()">white</button>
+        </div>
     </form>
     <div class="me">
         <div id="ansh1">Full name:</div>
@@ -47,6 +49,8 @@
         let ansh3 = document.getElementById('ansh3')
         let ansh4 = document.getElementById('ansh4')
 
+        let bg= document.getElementById('s11')
+
         function sam() {
             ansh1.innerText = s1.value
             ansh2.innerText = s2.value
@@ -54,16 +58,25 @@
             ansh4.innerText = s4.value
         }
 
-        function clean(){
+        function clean() {
             ansh1.innerText = " "
-             ansh2.innerText = " "
-              ansh3.innerText = " "
-               ansh4.innerText = " "
+            ansh2.innerText = " "
+            ansh3.innerText = " "
+            ansh4.innerText = " "
 
-                 s1.value = " "
-             s2.value = " "
-              s3.value = " "
-              s4.value = " "
+            s1.value = " "
+            s2.value = " "
+            s3.value = " "
+            s4.value = " "
+
+        }
+
+        function pick(){
+        bg.style.backgroundColor = "black"
+        }
+
+        function pick1(){
+            bg.style.backgroundColor = "white"
         }
     </script>
 </body>
