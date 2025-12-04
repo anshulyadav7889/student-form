@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div id="bg">
+        <h1 id="aa">hello</h1>
+    </div>
+
+    <button onclick="sam()">change</button>
+    <!-- <button onclick="adhya()">black</button> -->
+
+    <script>
+        let bg = document.getElementById("bg")
+        let aa = document.getElementById("aa")
+
+        let isWhite = true;
+
+        function sam() {
+            if (isWhite) {
+                bg.style.backgroundColor = "blue"
+                aa.style.color = "black"
+            }
+            else {
+                bg.style.backgroundColor = "black"
+                aa.style.color = "white"
+            }
+            isWhite = !isWhite;
+        }
+
+        // function adhya() {
+        //     bg.style.backgroundColor = "black"
+        //     aa.style.color = "white"
+        // }
+
+    </script>
+</body>
+
+</html>
